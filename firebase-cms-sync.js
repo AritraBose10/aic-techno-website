@@ -22,6 +22,17 @@
     appId: "1:159332667631:web:bf52340d7b0ce106af8b1a",
   };
 
+  // Temporary code-side overrides for mentor docs (keyed by Firestore doc id),
+  // used while the CMS can't be edited. Once the same values are saved in the
+  // CMS, remove the entry so the CMS is the source of truth again.
+  const MENTOR_OVERRIDES = {
+    // Rohan Sarma
+    WCEKpAgdtMXV6zd9F83v: {
+      role: "Social Scientist and Responsible Business Expert | Mentor and Advisor - Impact, Innovation & Strategy, AIC Techno",
+      photoUrl: "assets/rohan-sarma.jpeg",
+    },
+  };
+
   // Local IntersectionObserver for dynamic items added after page load
   const localObs = typeof IntersectionObserver !== "undefined"
     ? new IntersectionObserver((entries) => {
@@ -138,7 +149,7 @@
     db.collection("mentors").onSnapshot((snapshot) => {
       const extended = [];
       snapshot.forEach((doc) => {
-        extended.push({ id: doc.id, ...doc.data() });
+        extended.push({ id: doc.id, ...doc.data(), ...(MENTOR_OVERRIDES[doc.id] || {}) });
       });
 
       // Independent sort — no shared state with mentors sort
