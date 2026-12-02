@@ -28,6 +28,7 @@
   const MENTOR_OVERRIDES = {
     // Rohan Sarma
     WCEKpAgdtMXV6zd9F83v: {
+      name: "Prof. Rohan Sarma",
       role: "Social Scientist and Responsible Business Expert | Mentor and Advisor - Impact, Innovation & Strategy, AIC Techno",
       photoUrl: "assets/rohan-sarma.jpeg",
     },
