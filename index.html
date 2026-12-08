@@ -2,9 +2,35 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KQKKL677');</script>
+<!-- End Google Tag Manager -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AIC Techno Innovation and Incubation Council | West Bengal's First Atal Incubation Centre | aic-techno.com</title>
-<meta name="description" content="AIC Techno Innovation and Incubation Council — Center for Innovation & Entrepreneurship. West Bengal's first Atal Incubation Centre, supported by Atal Innovation Mission, NITI Aayog, Government of India.">
+<title>AIC Techno Innovation and Incubation Council | West Bengal's First Atal Incubation Centre</title>
+<meta name="description" content="AIC Techno Innovation and Incubation Council, Centre for Innovation and Entrepreneurship, is West Bengal’s first Atal Incubation Centre, supported by Atal Innovation Mission, NITI Aayog, Government of India.">
+<meta name="google-site-verification" content="B7Ox_nk_YR9kdgv2QcdX8_Mft9ixM9_fBlqWfFKO2_A" />
+<link rel="canonical" href="https://www.aic-techno.com/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#000000">
+<link rel="apple-touch-icon" href="assets/footerlogo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AIC Techno Innovation and Incubation Council">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="AIC Techno Innovation and Incubation Council | West Bengal&#x27;s First Atal Incubation Centre">
+<meta property="og:description" content="AIC Techno Innovation and Incubation Council, Centre for Innovation and Entrepreneurship, is West Bengal’s first Atal Incubation Centre, supported by Atal Innovation Mission, NITI Aayog, Government of India.">
+<meta property="og:url" content="https://www.aic-techno.com/">
+<meta property="og:image" content="https://www.aic-techno.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AIC Techno — Atal Incubation Centre, supported by NITI Aayog and Atal Innovation Mission, an initiative of Techno India University">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AIC Techno Innovation and Incubation Council | West Bengal&#x27;s First Atal Incubation Centre">
+<meta name="twitter:description" content="AIC Techno Innovation and Incubation Council, Centre for Innovation and Entrepreneurship, is West Bengal’s first Atal Incubation Centre, supported by Atal Innovation Mission, NITI Aayog, Government of India.">
+<meta name="twitter:image" content="https://www.aic-techno.com/assets/og-image.jpg">
 <link rel="icon" type="image/png" href="assets/footerlogo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -760,61 +786,74 @@ footer{background:#000;padding:60px 6vw 28px}
   .hero-h1{font-size:128px;letter-spacing:-4px}
 }
 
-/* ─── PUJO INSTALLATION POPUP ───────────────────────────── */
-.pujo-pop{
+/* ─── SITE ANNOUNCEMENT POPUP ──────────────────────────────
+   Shown once per browser session. Edit the copy in the #sitePop markup;
+   set data-ends="YYYY-MM-DD" on #sitePop to stop showing it after that day,
+   and bump data-version to show an updated popup to visitors who closed it. */
+.site-pop{
   position:fixed;inset:0;z-index:1100;
   display:flex;align-items:center;justify-content:center;padding:16px;
-  background:rgba(0,0,0,.72);backdrop-filter:blur(6px);
+  background:rgba(0,0,0,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
   opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease;
 }
-.pujo-pop.open{opacity:1;visibility:visible}
-.pujo-pop-panel{
-  position:relative;width:100%;max-width:820px;max-height:92vh;
-  display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
-  background:#fff;border-radius:20px;overflow:hidden;
-  box-shadow:0 30px 80px rgba(0,0,0,.45);
+.site-pop.open{opacity:1;visibility:visible}
+.site-pop-panel{
+  position:relative;width:100%;max-width:560px;max-height:92vh;overflow-y:auto;
+  background:var(--black);color:#fff;border:1px solid rgba(255,255,255,.12);border-radius:20px;
+  padding:40px 36px 32px;box-shadow:0 30px 80px rgba(0,0,0,.5);
   transform:translateY(16px) scale(.98);transition:transform .3s ease;
 }
-.pujo-pop.open .pujo-pop-panel{transform:none}
-.pujo-pop-img{background:#fff;min-height:0;border-right:1px solid var(--gray2)}
-.pujo-pop-img img{display:block;width:100%;height:100%;object-fit:contain;object-position:center top}
-.pujo-pop-body{padding:36px 32px 30px;display:flex;flex-direction:column;justify-content:center;overflow-y:auto}
-.pujo-pop-tag{
-  display:inline-block;align-self:flex-start;margin-bottom:16px;
-  padding:6px 12px;border-radius:999px;background:#FDECEC;color:#D62828;
-  font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
+.site-pop.open .site-pop-panel{transform:none}
+.site-pop-tag{
+  display:inline-flex;align-items:center;gap:9px;margin-bottom:18px;
+  padding:7px 14px;border:1px solid rgba(255,255,255,.2);border-radius:100px;
+  font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:rgba(255,255,255,.75);
 }
-.pujo-pop-body h3{font-size:28px;font-weight:900;line-height:1.15;letter-spacing:-.6px;color:var(--black);margin-bottom:6px}
-.pujo-pop-body h3 span{color:#D62828}
-.pujo-pop-body p{font-size:14.5px;color:var(--gray5);line-height:1.7;margin:12px 0 24px}
-.pujo-pop-actions{display:flex;flex-wrap:wrap;gap:10px}
-.pujo-pop-cta{
-  display:inline-flex;align-items:center;justify-content:center;
-  padding:13px 24px;border-radius:10px;background:#D62828;color:#fff;
-  font-size:14px;font-weight:800;letter-spacing:.3px;transition:background .2s,transform .2s;
+.site-pop-panel h3{font-size:30px;font-weight:900;line-height:1.12;letter-spacing:-.8px;margin-bottom:12px}
+.site-pop-panel h3 span{color:rgba(255,255,255,.45)}
+.site-pop-lead{font-size:14.5px;color:rgba(255,255,255,.6);line-height:1.7;margin-bottom:24px}
+.site-pop-options{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
+.site-pop-option{
+  display:flex;flex-direction:column;gap:6px;padding:18px 18px 16px;border-radius:14px;
+  border:1px solid rgba(255,255,255,.14);background:var(--black3);
+  transition:border-color .2s,transform .2s,background .2s;
 }
-.pujo-pop-cta:hover{background:#B51F1F;transform:translateY(-2px)}
-.pujo-pop-call{
-  display:inline-flex;align-items:center;justify-content:center;
-  padding:13px 20px;border-radius:10px;border:1.5px solid var(--gray3);color:var(--black);
-  font-size:14px;font-weight:700;transition:border-color .2s;
+.site-pop-option:hover,.site-pop-option:focus-visible{border-color:#fff;background:var(--black4);transform:translateY(-2px)}
+.site-pop-option strong{font-size:15.5px;font-weight:800;color:#fff}
+.site-pop-option small{font-size:12.5px;line-height:1.55;color:rgba(255,255,255,.55)}
+.site-pop-option em{margin-top:6px;font-style:normal;font-size:12.5px;font-weight:700;color:#fff}
+.site-pop-option.primary{background:#fff;border-color:#fff}
+.site-pop-option.primary strong,.site-pop-option.primary em{color:#000}
+.site-pop-option.primary small{color:var(--gray5)}
+.site-pop-option.primary:hover,.site-pop-option.primary:focus-visible{background:var(--gray1)}
+.site-pop-foot{font-size:12.5px;color:rgba(255,255,255,.45);line-height:1.6}
+.site-pop-foot a{color:rgba(255,255,255,.85);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.site-pop-close{
+  position:absolute;top:14px;right:14px;
+  width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.18);cursor:pointer;
+  background:transparent;color:#fff;font-size:20px;line-height:1;
+  display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s;
 }
-.pujo-pop-call:hover{border-color:var(--black)}
-.pujo-pop-close{
-  position:absolute;top:12px;right:12px;z-index:2;
-  width:36px;height:36px;border-radius:50%;border:none;cursor:pointer;
-  background:rgba(0,0,0,.6);color:#fff;font-size:20px;line-height:1;
-  display:flex;align-items:center;justify-content:center;transition:background .2s;
+.site-pop-close:hover,.site-pop-close:focus-visible{background:#fff;color:#000}
+@media(max-width:560px){
+  .site-pop-panel{padding:32px 22px 24px}
+  .site-pop-panel h3{font-size:24px}
+  .site-pop-options{grid-template-columns:1fr}
 }
-.pujo-pop-close:hover{background:rgba(0,0,0,.85)}
-@media(max-width:700px){
-  .pujo-pop-panel{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);max-width:420px}
-  .pujo-pop-img{height:36vh;border-right:none;border-bottom:1px solid var(--gray2)}
-  .pujo-pop-img img{object-fit:cover;object-position:center 48%}
-  .pujo-pop-body{padding:24px 22px 22px}
-  .pujo-pop-body h3{font-size:22px}
-  .pujo-pop-body p{margin:8px 0 18px}
-}
+
+/* ─── FAQ ─────────────────────────────────────────────────── */
+#faq{background:var(--gray1);scroll-margin-top:116px}
+.faq-list{max-width:900px;margin-top:40px;display:flex;flex-direction:column;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--gray2);border-radius:14px;transition:border-color .2s}
+.faq-item[open]{border-color:var(--black)}
+.faq-item summary{list-style:none;cursor:pointer;position:relative;padding:20px 60px 20px 24px;font-size:16px;font-weight:700;line-height:1.45;color:var(--black)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:'+';position:absolute;right:24px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:400;line-height:1;color:var(--gray5);transition:transform .2s}
+.faq-item[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq-item summary:focus-visible{outline:2px solid var(--black);outline-offset:2px;border-radius:14px}
+.faq-item p{padding:0 24px 22px;font-size:14.5px;line-height:1.75;color:var(--gray5)}
+.faq-item p a{color:var(--black);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){.faq-item summary{font-size:15px;padding:18px 52px 18px 18px}.faq-item p{padding:0 18px 18px}}
 
 /* ─── SOCIAL MEDIA BAR (above the header) ─────────────────── */
 .social-bar{position:fixed;top:0;left:0;right:0;z-index:101;height:32px;display:flex;align-items:center;justify-content:flex-end;gap:12px;padding:0 6vw;background:#000;border-bottom:1px solid rgba(255,255,255,.08)}
@@ -828,8 +867,182 @@ body{padding-top:32px}
 nav{top:32px}
 .nav-links{top:116px}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Corporation",
+  "@id": "https://www.aic-techno.com/#organization",
+  "name": "AIC Techno Innovation and Incubation Council",
+  "alternateName": "AIC Techno",
+  "url": "https://www.aic-techno.com/",
+  "logo": "https://www.aic-techno.com/assets/aic-main-logo.png",
+  "sameAs": [
+    "https://www.linkedin.com/company/aic-techno",
+    "https://www.instagram.com/aictechno/",
+    "https://www.facebook.com/people/AIC-Techno/61591157062584/"
+  ],
+  "description": "AIC Techno Innovation and Incubation Council, Centre for Innovation and Entrepreneurship, is West Bengal's first Atal Incubation Centre — a Techno India University initiative supported by Atal Innovation Mission, NITI Aayog, Government of India.",
+  "email": "contact@aic-techno.com",
+  "telephone": "+91-7890010537",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Offbeat CCU, Topsia",
+    "addressLocality": "Kolkata",
+    "addressRegion": "West Bengal",
+    "postalCode": "700039",
+    "addressCountry": "IN"
+  },
+  "location": {
+    "@type": "Place",
+    "name": "Offbeat CCU",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Offbeat CCU, Topsia",
+      "addressLocality": "Kolkata",
+      "addressRegion": "West Bengal",
+      "postalCode": "700039",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 22.53322,
+      "longitude": 88.39571
+    },
+    "hasMap": "https://maps.google.com/?q=Offbeat+CCU+TopCat+CCU+Topsia+Kolkata"
+  },
+  "areaServed": [
+    "Kolkata",
+    "West Bengal",
+    "Eastern India"
+  ],
+  "parentOrganization": {
+    "@type": "CollegeOrUniversity",
+    "name": "Techno India University",
+    "url": "https://technoindiauniversity.ac.in/"
+  },
+  "funder": {
+    "@type": "GovernmentOrganization",
+    "name": "Atal Innovation Mission, NITI Aayog, Government of India",
+    "url": "https://aim.gov.in/"
+  },
+  "knowsAbout": [
+    "Startup incubation",
+    "Pre-incubation",
+    "Startup acceleration",
+    "Social innovation",
+    "Social business",
+    "Artificial intelligence",
+    "Cybersecurity",
+    "EdTech",
+    "Media, entertainment and design",
+    "Coworking space in Kolkata"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "contact@aic-techno.com",
+    "telephone": "+91-7890010537",
+    "areaServed": "IN",
+    "availableLanguage": [
+      "English",
+      "Bengali",
+      "Hindi"
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.aic-techno.com/#website",
+  "url": "https://www.aic-techno.com/",
+  "name": "AIC Techno Innovation and Incubation Council",
+  "alternateName": "AIC Techno",
+  "inLanguage": "en-IN",
+  "publisher": {
+    "@id": "https://www.aic-techno.com/#organization"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.aic-techno.com/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is AIC Techno Innovation and Incubation Council?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AIC Techno Innovation and Incubation Council (AIC Techno) is West Bengal's first Atal Incubation Centre. It is a Techno India University initiative, supported by Atal Innovation Mission, NITI Aayog, Government of India, that helps startups go from idea to MVP to market from its centre at Offbeat CCU, Kolkata."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is AIC Techno recognised by the Government of India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. AIC Techno is formally supported by Atal Innovation Mission (AIM), NITI Aayog, Government of India, with grant-in-aid of up to ₹10 crore over five years to build incubation infrastructure. As an AIM-recognised Atal Incubation Centre it follows AIM guidelines on transparent selection, governance and public reporting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which sectors does AIC Techno incubate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AIC Techno incubates startups in three focus sectors: Social Innovation and Social Business; Emerging Technology, including AI, CS-IT, cybersecurity and EdTech; and Media, Entertainment and Design."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can my startup apply to AIC Techno?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose the track that matches your stage and apply through its form in the Apply section: Pre-Incubation for an idea or first prototype, Incubation for startups with a working prototype, or Scale-Up for startups ready to raise funds, expand or enter new markets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What support do incubated startups get?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Incubated startups get structured support from idea to MVP to market: workspace, an AI/Product Lab, a Media and Design Studio, expert mentorship from AIC Techno's ecosystem enablers, business clinics, investor connects and milestone-driven programmes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is AIC Techno located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AIC Techno is at Offbeat CCU, Topsia, Kolkata 700039, West Bengal — a creative and professional workspace that is well connected by metro, road and public transport. Open in Google Maps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I book coworking space at AIC Techno if I am not incubated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. External founders and freelancers can book a day pass for ₹500 per day or a dedicated desk for ₹6,500 per month, and anyone can book meeting rooms from ₹150 per hour. Incubated startups get lower rates. Book a workspace online."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I contact AIC Techno?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Email contact@aic-techno.com, call +91-78900 10537, or send us a message about your startup idea."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KQKKL677" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <div class="social-bar" role="complementary" aria-label="AIC Techno on social media">
   <span class="social-bar-label">Follow us</span>
   <div class="social-bar-links">
@@ -841,7 +1054,7 @@ nav{top:32px}
 
 <!-- ── NAV ──────────────────────────────────────────────────── -->
 <nav id="nav">
-  <div class="aic-logo-lockup"><img src="assets/aic-main-logo.png" alt="AIC Techno Innovation and Incubation Council — Atal Incubation Centre, in association with NITI Aayog and Atal Innovation Mission" class="aic-logo-img"><span class="aic-logo-text"><span class="t1">Atal Incubation Centre</span><span class="t2">Techno Innovation &amp; Incubation Council</span></span></div>
+  <div class="aic-logo-lockup"><img src="assets/aic-main-logo-web.png" alt="AIC Techno Innovation and Incubation Council — Atal Incubation Centre, in association with NITI Aayog and Atal Innovation Mission" class="aic-logo-img"><span class="aic-logo-text"><span class="t1">Atal Incubation Centre</span><span class="t2">Techno Innovation &amp; Incubation Council</span></span></div>
 
   <div class="nav-links">
     <a href="#tig">About TIG</a>
@@ -849,11 +1062,12 @@ nav{top:32px}
     <a href="#location">Location</a>
     <a href="#workspace">Workspace</a>
     <a href="#mentors">Ecosystem Enablers</a>
-    <a href="https://aic-techno.com/back2bengal">Back2Bengal</a>
+    <a href="/back2bengal">Back2Bengal</a>
     <a href="#careers">Careers</a>
     <a href="#partners">Partners</a>
     <a href="#gallery">Gallery</a>
     <a href="news.html">News</a>
+    <a href="#faq">FAQ</a>
     <a href="/booking">Book Workspace</a>
     <a href="startup-login.html" class="nav-cta">Startup Login</a>
   </div>
@@ -984,7 +1198,7 @@ nav{top:32px}
     <div class="aic-card rev" style="transition-delay:.16s">
       <div class="aic-icon">📍</div>
       <div class="aic-title">West Bengal's First</div>
-      <p class="aic-desc">AIC Techno Innovation and Incubation Council will be West Bengal's first government-recognised Atal Incubation Centre — positioning Kolkata and Eastern India as a serious destination for AI, social enterprise and the creative economy.</p>
+      <p class="aic-desc">AIC Techno Innovation and Incubation Council is West Bengal's first government-recognised Atal Incubation Centre — positioning Kolkata and Eastern India as a serious destination for AI, social enterprise and the creative economy.</p>
     </div>
   </div>
   <div class="aic-bottom">
@@ -1007,7 +1221,40 @@ nav{top:32px}
   <h2 class="sec-h dark-text rev">Apply to AIC Techno</h2>
   <p class="sec-p dark-text rev">Whatever stage you're at, there's a way in. Choose the track that fits where your startup is today — and apply through the form for that stage.</p>
 
-  <div class="apply-grid"></div>
+  <div class="apply-grid"><!-- cms-fallback:apply -->
+<div class="apply-card">
+            <div class="apply-stage">
+              <span class="num">1</span> Pre-Incubation
+            </div>
+            <h3>Pre-Incubation</h3>
+            <p>For students or founders with an idea, looking to validate it, form a team, or build the first prototype.</p>
+            <a class="apply-btn" href="https://forms.gle/pVnKUPgfkyxPjhpTA" target="_blank" rel="noopener">
+              Apply Now →
+            </a>
+          </div>
+        
+          <div class="apply-card">
+            <div class="apply-stage">
+              <span class="num">2</span> Incubation
+            </div>
+            <h3>Incubation</h3>
+            <p>For startups with a working prototype, looking for mentoring, product development, first customers, and seed readiness.</p>
+            <a class="apply-btn" href="https://forms.gle/GERw6k6WYNAMcdZ87" target="_blank" rel="noopener">
+              Apply Now →
+            </a>
+          </div>
+        
+          <div class="apply-card">
+            <div class="apply-stage">
+              <span class="num">3</span> Scale-Up
+            </div>
+            <h3>Scale-Up</h3>
+            <p>For startups ready to expand, raise funds, build partnerships, enter new markets, or scale operations.</p>
+            <a class="apply-btn" href="https://forms.gle/GxNbFg71CtuiNA9p7" target="_blank" rel="noopener">
+              Apply Now →
+            </a>
+          </div>
+<!-- /cms-fallback:apply --></div>
 </section>
 
 <!-- ── MENTORS ───────────────────────────────────────────────── -->
@@ -1021,10 +1268,273 @@ nav{top:32px}
   </div>
 
   <h3 class="board-label rev">Advisory Board</h3>
-  <div class="mentor-grid rev board-grid"></div>
+  <div class="mentor-grid rev board-grid"><!-- cms-fallback:board0 -->
+<div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">MR</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/meghdut-roychowdhury.jpeg" alt="Meghdut RoyChowdhury" loading="lazy">
+        </div>
+        <div class="mentor-name">Meghdut RoyChowdhury</div>
+        <div class="mentor-role">Chief Mentor</div>
+        <p class="mentor-bio">Executive Director & Chief Innovation Officer, Techno India Group — serial entrepreneur and innovation leader mentoring founders on AI, product and scale.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/meghdutroychowdhury/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">RC</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/ravindra-chamaria.jpeg" alt="Ravindra Chamaria" loading="lazy">
+        </div>
+        <div class="mentor-name">Ravindra Chamaria</div>
+        <div class="mentor-role">Head of Advisory Board</div>
+        <p class="mentor-bio">Chairman & Managing Director of Infinity Group — a first-generation entrepreneur, philanthropist and pioneer in sustainable real estate development in Eastern India.</p>
+        
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">DC</span>
+          <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/boardMembers%2F1788250743906-bhaskar-chatterjee.jpg?alt=media&token=56831c0f-620f-4da8-adf4-26cad23be35d" alt="Dr. Bhaskar Chatterjee" loading="lazy">
+        </div>
+        <div class="mentor-name">Dr. Bhaskar Chatterjee</div>
+        <div class="mentor-role">Principal Advisor</div>
+        <p class="mentor-bio">Dr. Bhaskar Chatterjee, widely regarded as the Father of Indian CSR, is a distinguished civil servant and visionary who shaped India’s corporate social responsibility framework.</p>
+        <a class="mentor-linkedin" href="https://bhaskarchatterjee.in/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">BP</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/dr-biplab-pal.jpeg" alt="Dr. Biplab Pal" loading="lazy">
+        </div>
+        <div class="mentor-name">Dr. Biplab Pal</div>
+        <div class="mentor-role">Senior Advisor</div>
+        <p class="mentor-bio">IIT Kharagpur-trained Ph.D., UMBC adjunct faculty and deep-tech founder with 25+ U.S. patents — an AI researcher and mentor helping innovators move from idea to product, capital and global market.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/biplab-pal-phd-4ab94b3/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">UC</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/prof-ujjwal-kr-chowdhury.jpeg" alt="Prof. Ujjwal Kr. Chowdhury" loading="lazy">
+        </div>
+        <div class="mentor-name">Prof. Ujjwal Kr. Chowdhury</div>
+        <div class="mentor-role">Advisor – Branding & Communications</div>
+        <p class="mentor-bio">Media educator and communications strategist — former Pro Vice Chancellor and Dean of media & communication schools across Adamas, Symbiosis, Amity and Pearl Academy — advising founders on branding, storytelling and public communications.</p>
+        <a class="mentor-linkedin" href="https://in.linkedin.com/in/ujjwalkchowdhury" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">JS</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/jaideep-sen.jpeg" alt="Jaideep Sen" loading="lazy">
+        </div>
+        <div class="mentor-name">Jaideep Sen</div>
+        <div class="mentor-role">Advisor</div>
+        <p class="mentor-bio">A global business and technology leader — President & Global Chief Business Officer with senior leadership experience across Amazon, Microsoft, Intel and HPE. A Harvard Business School PLD alumnus, he advises founders on strategy, scale and go-to-market.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/jaideep-sen-21294587/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">AC</span>
+          <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/boardMembers%2F1785841159322-1657275235094.jpg?alt=media&token=7934be91-a2b1-49ab-ad96-433dae5701f4" alt="Avishek Paul Chowdhury" loading="lazy">
+        </div>
+        <div class="mentor-name">Avishek Paul Chowdhury</div>
+        <div class="mentor-role">Advisor – Hospitality</div>
+        <p class="mentor-bio">Hospitality entrepreneur with Hotel Sonar Bangla — building a value-based hotel chain for the middle market across Eastern India, advising founders on operations, guest experience and scaling service-led ventures.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/avishek-paul-chowdhury-9239911b2/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">AD</span>
+          <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/boardMembers%2F1785841244716-images.jpg?alt=media&token=94240934-b0a0-428e-a394-18228e7eae32" alt="Ayanabh Debgupta" loading="lazy">
+        </div>
+        <div class="mentor-name">Ayanabh Debgupta</div>
+        <div class="mentor-role">Advisor – HealthTech</div>
+        <p class="mentor-bio">Regional Chief Operating Officer (East) at Manipal Hospitals and co-founder of Medica Superspecialty Hospital — Co-Chairman of the CII ER Healthcare Taskforce and a healthcare angel investor, mentoring founders across health systems, operations and med-tech.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/ayanabh-debgupta-5aa5091a/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">AB</span>
+          <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/boardMembers%2F1785841314997-1600881595897.jpg?alt=media&token=463bd16c-a6b8-4fa4-a872-575fb17ab1a3" alt="Abhijit (Jit) Banerjee" loading="lazy">
+        </div>
+        <div class="mentor-name">Abhijit (Jit) Banerjee</div>
+        <div class="mentor-role">Advisor – Technology Commercialization</div>
+        <p class="mentor-bio">PhD leading technology commercialization at the University of Connecticut — spanning patenting, licensing, venture development and the university's Technology Incubation Program. A business-development and alliance-management professional advising founders on moving research from lab to market.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/abhijit-jit-banerjee-ab4b77a/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">KM</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/kaustav-majumdar.jpeg" alt="Kaustav Majumdar" loading="lazy">
+        </div>
+        <div class="mentor-name">Kaustav Majumdar</div>
+        <div class="mentor-role">Advisor</div>
+        <p class="mentor-bio">An incubation and startup-ecosystem professional and guest lecturer at IIM Kozhikode, associated with IIM Calcutta Innovation Park’s North East Accelerator. He supports early-stage founders through mentorship, acceleration, and market access.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/kaustavmajumdar/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">PS</span>
+          <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/boardMembers%2F1796723006850-WhatsApp-Image-2026-12-08-at-3-09-34-PM.jpeg?alt=media&token=09fd66d8-4cb7-46fa-a8fe-9141c4f89c25" alt="prof. rohan sarma" loading="lazy">
+        </div>
+        <div class="mentor-name">prof. rohan sarma</div>
+        <div class="mentor-role">Advisor - Strategy & Impact</div>
+        
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/rohansarma/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+<!-- /cms-fallback:board0 --></div>
 
   <h3 class="board-label rev">Executive Board</h3>
-  <div class="mentor-grid rev board-grid"></div>
+  <div class="mentor-grid rev board-grid"><!-- cms-fallback:board1 -->
+<div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">RS</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/dr-rohini-sharma.jpeg" alt="Dr. Rohini Sharma" loading="lazy">
+        </div>
+        <div class="mentor-name">Dr. Rohini Sharma</div>
+        <div class="mentor-role">Chief Operating Officer</div>
+        <p class="mentor-bio">Chief Operating Officer of AIC Techno Innovation and Incubation Council — an incubation and innovation professional who drives day-to-day operations, programme delivery and end-to-end startup support across the centre.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/dr-rohini-sharma-7b07843b/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">AG</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/anamitra-ghosh.png" alt="Anamitra Ghosh" loading="lazy">
+        </div>
+        <div class="mentor-name">Anamitra Ghosh</div>
+        <div class="mentor-role">Entrepreneur in Residence</div>
+        <p class="mentor-bio">Co-founder, Sconto — building financial and behavioural infrastructure for India's 53M+ college students. An operator at the intersection of distribution, product, and emerging markets.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/anamitra-ghosh" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">PL</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/pauline-laravoire.jpeg" alt="Pauline Laravoire" loading="lazy">
+        </div>
+        <div class="mentor-name">Pauline Laravoire</div>
+        <div class="mentor-role">Vertical Head, Social Innovation</div>
+        <p class="mentor-bio">Sustainability Director of Techno India Group and founder of the rebalance institute — driving education for sustainability, social entrepreneurship and systemic change.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/paulinelaravoire/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">ST</span>
+          <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/boardMembers%2F1786093406792-WhatsApp-Image-2026-08-07-at-2-31-55-PM.jpeg?alt=media&token=d741e8e8-afed-4e18-81c5-93b6a13dd9ae" alt="Skannd Tyagi" loading="lazy">
+        </div>
+        <div class="mentor-name">Skannd Tyagi</div>
+        <div class="mentor-role">Vertical Head, Emerging Technology</div>
+        <p class="mentor-bio">Serial entrepreneur and deep tech founder building Mould Innovation, Vedaska Ventures, Wow! Circle, Starshot Ventures, and GCII. Two-time TEDx speaker and SPIEF/BRICS panelist who has mentored 500+ startups over 13 years and published research on AI in healthcare in the India Health Journal.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/skanndtyagi/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">DC</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/dibya-chatterjee.jpeg" alt="Dibya Chatterjee" loading="lazy">
+        </div>
+        <div class="mentor-name">Dibya Chatterjee</div>
+        <div class="mentor-role">Vertical Head, Media & Entertainment</div>
+        <p class="mentor-bio">Writer-director-producer and founder of Handykraft Pictures — writer and co-creator of the acclaimed dark comedy Afsos (Amazon Prime Video), crafting original, genre-blending stories across film and screen.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/dibya-chatterjee-967a3357/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">DC</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/dickie-currer-ganguli.jpeg" alt="Dickie Currer-Ganguli" loading="lazy">
+        </div>
+        <div class="mentor-name">Dickie Currer-Ganguli</div>
+        <div class="mentor-role">Lead, Global Partnerships</div>
+        <p class="mentor-bio">Co-Founder of APAC Innovation Hub and Hype Man Media — Mentor, Investor and Board Advisor with a global keynote presence. Specialist in building and connecting startup ecosystems across international markets.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/dickiecurrer" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">PC</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/puja-currer-ganguli.jpeg" alt="Puja Currer-Ganguli" loading="lazy">
+        </div>
+        <div class="mentor-name">Puja Currer-Ganguli</div>
+        <div class="mentor-role">Lead, Innovation Programs</div>
+        <p class="mentor-bio">Co-Founder of APAC Innovation Hub and Hype Man Media — sustainability and innovation strategist working across global markets. Specialist in designing and delivering high-impact innovation programs.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/puja-currer-ganguli" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">AS</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/boardMembers/anubhab-sarkar.png" alt="Anubhab Sarkar" loading="lazy">
+        </div>
+        <div class="mentor-name">Anubhab Sarkar</div>
+        <div class="mentor-role">Lead - Legal, Fundraising and Deal structuring</div>
+        <p class="mentor-bio">He regularly advises startups, founders, venture capital and private equity funds, and emerging businesses on fundraises, M&A, governance, regulatory strategy, and disputes. He is recognised by Chambers and Partners, Legal 500, and IFLR1000 as a leading practitioner in corporate and dispute resolution.</p>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/sarkaranubhab/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+<!-- /cms-fallback:board1 --></div>
 
 </section>
 
@@ -1038,7 +1548,631 @@ nav{top:32px}
     </div>
   </div>
 
-  <div class="mentor-grid rev"></div>
+  <div class="mentor-grid rev"><!-- cms-fallback:social -->
+<div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SB</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/sheena-bhalla.png" alt="Sheena Bhalla" loading="lazy">
+        </div>
+        <div class="mentor-name">Sheena Bhalla</div>
+        <div class="mentor-role">Former Google Executive & Founder, Module Xero</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/sheenabhalla" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">MD</span>
+          <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/mentors%2F1788252402202-manojdas.jpg?alt=media&token=dc604075-2e25-4f66-8dfd-ca62bf49eca9" alt="Manoj Das" loading="lazy">
+        </div>
+        <div class="mentor-name">Manoj Das</div>
+        <div class="mentor-role">Deputy Commissioner of Customs at Govt of India</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/manoj-das-a921291b/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">AM</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/agni-mitra.jpeg" alt="Agni Mitra" loading="lazy">
+        </div>
+        <div class="mentor-name">Agni Mitra</div>
+        <div class="mentor-role">Founder & CEO, Amwoodo</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/iamagnimitra/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SC</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/sujata-chatterjee.jpeg" alt="Sujata Chatterjee" loading="lazy">
+        </div>
+        <div class="mentor-name">Sujata Chatterjee</div>
+        <div class="mentor-role">Founder & MD, Twirl.store</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/sujata-chatterjee-03a055162/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">JM</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/jinali-mody.jpeg" alt="Jinali Mody" loading="lazy">
+        </div>
+        <div class="mentor-name">Jinali Mody</div>
+        <div class="mentor-role">Founder, Banofi Leather</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/modyjinali/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SA</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/siddharth-agarwal.jpeg" alt="Siddharth Agarwal" loading="lazy">
+        </div>
+        <div class="mentor-name">Siddharth Agarwal</div>
+        <div class="mentor-role">Founder, Veditum India Foundation</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/agarwalsid/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">AS</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/aishik-saha.jpeg" alt="Aishik Saha" loading="lazy">
+        </div>
+        <div class="mentor-name">Aishik Saha</div>
+        <div class="mentor-role">Co-founder & Director, Avagam Ventures & Givo</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/aishiks/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SJ</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/shashank-jasrapuria.jpeg" alt="Shashank Jasrapuria" loading="lazy">
+        </div>
+        <div class="mentor-name">Shashank Jasrapuria</div>
+        <div class="mentor-role">Commercial Lead, Meine Electric</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/shashankjasrapuria/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">AM</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/ajay-mittal.jpeg" alt="Ajay Mittal" loading="lazy">
+        </div>
+        <div class="mentor-name">Ajay Mittal</div>
+        <div class="mentor-role">Independent Consultant</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/ajaymittal033/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">IG</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/indrajit-ghosh.jpeg" alt="Indrajit Ghosh" loading="lazy">
+        </div>
+        <div class="mentor-name">Indrajit Ghosh</div>
+        <div class="mentor-role">Global Technology Executive · CEO · Board Advisor</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/indrajit-ghosh" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SS</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/subhrangshu-sanyal.jpeg" alt="Subhrangshu Sanyal" loading="lazy">
+        </div>
+        <div class="mentor-name">Subhrangshu Sanyal</div>
+        <div class="mentor-role">Former CEO, IIM Calcutta Innovation Park</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/subhrangshu-sanyal/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SR</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/sumit-lai-roy.jpeg" alt="Sumit Lai Roy" loading="lazy">
+        </div>
+        <div class="mentor-name">Sumit Lai Roy</div>
+        <div class="mentor-role">Founder, Univbrands</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/sumit-roy-univbrands/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">VS</span>
+          <img src="assets/vamsee-sistla.jpeg" alt="Vamsee Sistla" loading="lazy">
+        </div>
+        <div class="mentor-name">Vamsee Sistla</div>
+        <div class="mentor-role">AI/ML Leader & Startup Mentor</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/vamseesistla/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">PS</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/purabi-sarkar.jpeg" alt="Purabi Sarkar" loading="lazy">
+        </div>
+        <div class="mentor-name">Purabi Sarkar</div>
+        <div class="mentor-role">Business Development Lead – Netimpact | Marketing & Brand Strategy</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/purabi-sarkar-91765b1/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">MJ</span>
+          <img src="assets/monika-jhunjhunwala.jpeg" alt="Monika Jhunjhunwala" loading="lazy">
+        </div>
+        <div class="mentor-name">Monika Jhunjhunwala</div>
+        <div class="mentor-role">Strategic Financial Advisor | ICF-Trained Life, Executive & Student Coach</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/monika-jhunjhunwala-01762658/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">MA</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/dr-manisha-acharya.jpeg" alt="Dr Manisha Acharya" loading="lazy">
+        </div>
+        <div class="mentor-name">Dr Manisha Acharya</div>
+        <div class="mentor-role">Startup & Incubator Ecosystem Builder | Founder, WEneurs Forum</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/drmanishaacharya/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SS</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/swapnil-sinha-phd.jpeg" alt="Swapnil Sinha, PhD" loading="lazy">
+        </div>
+        <div class="mentor-name">Swapnil Sinha, PhD</div>
+        <div class="mentor-role">CEO, IIT Guwahati BioNEST | Strategic Leader</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/swapnil-sinha-phd-9a07b311/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">AT</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/ayush-tyagi.jpeg" alt="Ayush Tyagi" loading="lazy">
+        </div>
+        <div class="mentor-name">Ayush Tyagi</div>
+        <div class="mentor-role">Government Consulting | Startup Advisory & Investments</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/ayusshtyagi" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">KB</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/koustubh-bhattacharya.jpeg" alt="Koustubh Bhattacharya" loading="lazy">
+        </div>
+        <div class="mentor-name">Koustubh Bhattacharya</div>
+        <div class="mentor-role">Management Consulting | Government Relations & Policy Advisory | Startup Mentoring</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/koustave" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">RA</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/rishav-agarwal.jpeg" alt="Rishav Agarwal" loading="lazy">
+        </div>
+        <div class="mentor-name">Rishav Agarwal</div>
+        <div class="mentor-role">Founder | Entrepreneur | Angel Investor | Startup Growth & Platform Strategy</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/rishav-agarwal" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">DD</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/debapratim-das.jpeg" alt="Debapratim Das" loading="lazy">
+        </div>
+        <div class="mentor-name">Debapratim Das</div>
+        <div class="mentor-role">Financial Services Professional | Innovation & Business Strategy</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/debapdas" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SS</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/shalini-singh.jpeg" alt="Shalini Singh" loading="lazy">
+        </div>
+        <div class="mentor-name">Shalini Singh</div>
+        <div class="mentor-role">COO, Agri-Food Business Incubation Centre, IIT Kharagpur | GTM & Ecosystem Development</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/shalini-singh-127a9415" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">MP</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/mudar-patherya.jpeg" alt="Mudar Patherya" loading="lazy">
+        </div>
+        <div class="mentor-name">Mudar Patherya</div>
+        <div class="mentor-role">Founder, Trisys Communications | Investor, Writer & Civic Activist</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/mudar-patherya-06bb24134/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">PM</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/pramita-mukherjee.jpeg" alt="Pramita Mukherjee" loading="lazy">
+        </div>
+        <div class="mentor-name">Pramita Mukherjee</div>
+        <div class="mentor-role">Animation & VFX Professional | Women in Animation Mentor</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/pramita-mukherjee-46039917/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">PS</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/pradipto-sengupta.jpeg" alt="Pradipto Sengupta" loading="lazy">
+        </div>
+        <div class="mentor-name">Pradipto Sengupta</div>
+        <div class="mentor-role">Head of Character FX, DreamWorks Animation</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/pradipto-sengupta-animator/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">AD</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/dr-amit-das.jpeg" alt="Dr. Amit Das" loading="lazy">
+        </div>
+        <div class="mentor-name">Dr. Amit Das</div>
+        <div class="mentor-role">Director & CHRO, The Times of India | Global HR Leader</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/dr-amit-das-phd-27b9a38" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SR</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/sankha-ray.jpeg" alt="Sankha Ray" loading="lazy">
+        </div>
+        <div class="mentor-name">Sankha Ray</div>
+        <div class="mentor-role">Innovation & Incubation Leader | Founder, CraftsNation</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/sankha-ray-9b161423/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">AB</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/ananya-biswas.jpeg" alt="Ananya Biswas" loading="lazy">
+        </div>
+        <div class="mentor-name">Ananya Biswas</div>
+        <div class="mentor-role">Founder, VERB</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/ananya-biswas-79b70973/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">VN</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/viveck-napaul.jpeg" alt="Vivek Nag Paul" loading="lazy">
+        </div>
+        <div class="mentor-name">Vivek Nag Paul</div>
+        <div class="mentor-role">Social Business | Euro-Asian Network Specialist</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/euroasiannetwork/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SS</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/shubho-sengupta.jpeg" alt="Shubho Sengupta" loading="lazy">
+        </div>
+        <div class="mentor-name">Shubho Sengupta</div>
+        <div class="mentor-role">Brand Communications Leader | Media & ITES</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/shubho/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">MC</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/mitin-chakraborty.jpeg" alt="Mitin Chakraborty" loading="lazy">
+        </div>
+        <div class="mentor-name">Mitin Chakraborty</div>
+        <div class="mentor-role">CMO, Landmark Group | Marketing & Retail</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/mitinc/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">VV</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/viveck-vaswani.jpeg" alt="Viveck Vaswani" loading="lazy">
+        </div>
+        <div class="mentor-name">Viveck Vaswani</div>
+        <div class="mentor-role">Film Producer & Entertainment Industry Veteran</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/prof-viveck-vaswani-92b566159/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">MM</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/mathew-mattam.jpeg" alt="Mathew Mattam" loading="lazy">
+        </div>
+        <div class="mentor-name">Mathew Mattam</div>
+        <div class="mentor-role">Founder, CYDA / YouthAid / TrashTech | Social Business</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/mathew-mattam-165ab115/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">VJ</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/vinod-janardan.jpeg" alt="Vinod Janardan" loading="lazy">
+        </div>
+        <div class="mentor-name">Vinod Janardan</div>
+        <div class="mentor-role">Founder, Team Rustic | Co-founder, Eva Live | Live Events</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/vinod-janardhan/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">RA</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/roshan-abbas.jpeg" alt="Roshan Abbas" loading="lazy">
+        </div>
+        <div class="mentor-name">Roshan Abbas</div>
+        <div class="mentor-role">Film Director, Events & Media | Entertainment</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/roshan-abbas/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">AR</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/arup-roy.jpeg" alt="Arup Roy" loading="lazy">
+        </div>
+        <div class="mentor-name">Arup Roy</div>
+        <div class="mentor-role">Founder & CEO, Red Apple Technologies | Game Design, AR/VR</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/aruproy78/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">HR</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/dr-km-hasan-ripon.jpeg" alt="Dr KM Hasan Ripon" loading="lazy">
+        </div>
+        <div class="mentor-name">Dr KM Hasan Ripon</div>
+        <div class="mentor-role">Executive Director, Daffodil Group | MD, GEN Bangladesh</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/kmhasanripon/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SL</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/sudhan-lamsal.jpeg" alt="Sudhan Lamsal" loading="lazy">
+        </div>
+        <div class="mentor-name">Sudhan Lamsal</div>
+        <div class="mentor-role">Development Sector Trainer & Coach | Social Business</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/sudhan-lamsal-746b2b277/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SR</span>
+          <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/mentors%2F1790764059210-sannah.jpg?alt=media&token=65cf6030-13fa-44e1-b947-6e5a85a5beec" alt="Sannah Rajpurohit" loading="lazy">
+        </div>
+        <div class="mentor-name">Sannah Rajpurohit</div>
+        <div class="mentor-role">Business Development Specialist, Digital & AI for EEMEA  Mastercard</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/sannah-rajpurohit-9065a69?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">PK</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/prasenjit-kundu.jpeg" alt="Prasenjit Kundu" loading="lazy">
+        </div>
+        <div class="mentor-name">Prasenjit Kundu</div>
+        <div class="mentor-role">CEO, SkillSonics | IT-ITES & Social Sector</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/prasenjitkkundu/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SD</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/sumit-dasgupta.jpeg" alt="Sumit Dasgupta" loading="lazy">
+        </div>
+        <div class="mentor-name">Sumit Dasgupta</div>
+        <div class="mentor-role">Founder, Allcap Communications Pvt Ltd</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/sumit-das-gupta-580b88162/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">VB</span>
+          <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/mentors%2F1787823775660-1775898031926.png?alt=media&token=4d25059c-47df-4ae1-b796-8e96daa7a6aa" alt="Vinayy Bahety" loading="lazy">
+        </div>
+        <div class="mentor-name">Vinayy Bahety</div>
+        <div class="mentor-role">Fractional CMO, Avore Electric</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/vinaybahety/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SJ</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/shantanu-jain.jpeg" alt="Shantanu Jain" loading="lazy">
+        </div>
+        <div class="mentor-name">Shantanu Jain</div>
+        <div class="mentor-role">Co-founder, ReadOn | Investor Educator, Markets by Zerodha Hindi | CA (AIR 10)</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/shantanujain13/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">SS</span>
+          <img src="https://storage.googleapis.com/aic-techno-cms.firebasestorage.app/mentors/sandeep-sengupta.png" alt="Sandeep Sengupta" loading="lazy">
+        </div>
+        <div class="mentor-name">Sandeep Sengupta</div>
+        <div class="mentor-role">Founder / Director, ISOAH</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/sandeepsengupta" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">NB</span>
+          <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/mentors%2F1786093570415-1769700729850.jpg?alt=media&token=f93bca27-4c56-4a17-b7e7-87f954bb0de9" alt="Navkaran Singh Bagga" loading="lazy">
+        </div>
+        <div class="mentor-name">Navkaran Singh Bagga</div>
+        <div class="mentor-role">Founder & CEO, Akvo Atmospheric Water Systems</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/nsbagga/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">MG</span>
+          
+        </div>
+        <div class="mentor-name">Monishi Ghosh</div>
+        <div class="mentor-role">Director and CEO, MGH Distribution, MGH Group</div>
+        <a class="mentor-linkedin" href="www.linkedin.com/in/monishi-ghosh" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">IB</span>
+          <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/mentors%2F1790764263857-indira.jpg?alt=media&token=37a2fe4b-baaf-4cf8-a3ed-4ebaaeaa53f2" alt="Indira Basu" loading="lazy">
+        </div>
+        <div class="mentor-name">Indira Basu</div>
+        <div class="mentor-role">Carbon Markets Specialist, Quantum Commodity Intelligence</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/indira-basu-8b536b112/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+    
+      <div class="mentor-card">
+        <div class="mentor-avatar">
+          <span class="mentor-initials">BC</span>
+          <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/mentors%2F1790764439793-bhuvanesh.jpg?alt=media&token=dbda4523-06ff-4ed1-8b36-548f78a4304e" alt="Bhuvanesh Changrani" loading="lazy">
+        </div>
+        <div class="mentor-name">Bhuvanesh Changrani</div>
+        <div class="mentor-role">Chief Business Officer, DailyObjects</div>
+        <a class="mentor-linkedin" href="https://www.linkedin.com/in/bhuvaneshchangrani/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.78a1.64 1.64 0 1 0 0 3.28 1.64 1.64 0 0 0 0-3.28z"/></svg>
+                LinkedIn
+               </a>
+      </div>
+<!-- /cms-fallback:social --></div>
 
   <div class="mentors-more rev">
     <button type="button" class="mentors-more-btn" id="mentorsMoreBtn" aria-haspopup="dialog">
@@ -1048,22 +2182,26 @@ nav{top:32px}
 
 </section>
 
-<!-- ── PUJO INSTALLATION POPUP ────────────────────────────────── -->
-<div class="pujo-pop" id="pujoPop" role="dialog" aria-modal="true" aria-labelledby="pujoPopTitle">
-  <div class="pujo-pop-panel">
-    <button type="button" class="pujo-pop-close" id="pujoPopClose" aria-label="Close">&times;</button>
-    <div class="pujo-pop-img">
-      <img src="assets/pujo-poster.jpg" alt="AIC Techno Durga Puja campaign: This Pujo, turn your big idea into a bigger dream. Register now, apply at aic-techno.com">
+<!-- ── SITE ANNOUNCEMENT POPUP (see the .site-pop CSS comment for options) ── -->
+<div class="site-pop" id="sitePop" role="dialog" aria-modal="true" aria-labelledby="sitePopTitle" data-version="2026-12-workspace" data-ends="">
+  <div class="site-pop-panel">
+    <button type="button" class="site-pop-close" id="sitePopClose" aria-label="Close">&times;</button>
+    <span class="site-pop-tag"><span class="cs-dot"></span>Now open · Offbeat CCU, Kolkata</span>
+    <h3 id="sitePopTitle">Build your startup at <span>West Bengal's first Atal Incubation Centre.</span></h3>
+    <p class="site-pop-lead">Book a workspace online, or apply to be incubated at AIC Techno — mentors, labs, funding access and a community of founders.</p>
+    <div class="site-pop-options">
+      <a href="/booking" class="site-pop-option primary" data-pop-close>
+        <strong>Book a Workspace</strong>
+        <small>Day passes, dedicated desks, meeting rooms, virtual offices and labs.</small>
+        <em>Book now →</em>
+      </a>
+      <a href="#apply" class="site-pop-option" data-pop-close>
+        <strong>Apply for Incubation</strong>
+        <small>Tracks for every stage, from idea to scaling startup.</small>
+        <em>See tracks →</em>
+      </a>
     </div>
-    <div class="pujo-pop-body">
-      <span class="pujo-pop-tag">Spotted across Kolkata · Durga Puja</span>
-      <h3 id="pujoPopTitle">This Pujo, turn your big idea into <span>a bigger dream.</span></h3>
-      <p>Saw our installations around the city this Pujo? Your startup journey starts here — apply to AIC Techno and build with West Bengal's first Atal Incubation Centre.</p>
-      <div class="pujo-pop-actions">
-        <a href="contact.html?source=durga-puja-2026" class="pujo-pop-cta" id="pujoPopCta">Register Now</a>
-        <a href="tel:+917890010537" class="pujo-pop-call">Call +91-78900 10537</a>
-      </div>
-    </div>
+    <p class="site-pop-foot">Questions? Call <a href="tel:+917890010537">+91-78900 10537</a> or <a href="/contact?source=site-popup">send us a message</a>.</p>
   </div>
 </div>
 
@@ -1123,7 +2261,7 @@ nav{top:32px}
           <div><h4>Infrastructure</h4><p>Modern collaborative workspace with labs, meeting rooms, event space and high-speed internet.</p></div>
         </div>
         <div class="loc-detail rev" style="transition-delay:.24s">
-          <div><h4>Book a Visit</h4><p>Reach out at <a href="mailto:contact@aic-techno.com" style="color:#000;font-weight:600">contact@aic-techno.com</a> to schedule a tour once operations begin.</p></div>
+          <div><h4>Book a Visit</h4><p>Reach out at <a href="mailto:contact@aic-techno.com" style="color:#000;font-weight:600">contact@aic-techno.com</a> to schedule a visit.</p></div>
         </div>
       </div>
     </div>
@@ -1134,17 +2272,47 @@ nav{top:32px}
 <section id="workspace" style="background:var(--black);scroll-margin-top:116px">
   <div class="sec-tag light rev">Work From AIC Techno</div>
   <h2 class="sec-h light-text rev">Workspace Booking Details</h2>
-  <p class="sec-p light-text rev">Founders, freelancers and teams can work from Offbeat CCU, Kolkata — choose a flexible day pass, a dedicated desk, a private meeting room, a virtual office or full lab access. Online booking is on the way; here's what will be available.</p>
+  <p class="sec-p light-text rev">Founders, freelancers and teams can work from Offbeat CCU, Kolkata — choose a flexible day pass, a dedicated desk, a private meeting room, a virtual office or full lab access. Pick a plan below and book online in a few minutes.</p>
 
   <div style="display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.2);border-radius:100px;padding:9px 20px;margin-top:22px;font-size:12px;font-weight:600;color:rgba(255,255,255,.7);letter-spacing:.5px">
-    <span class="cs-dot"></span>Online booking coming soon
+    <span class="cs-dot"></span>Online booking is now open
   </div>
 
-  <div class="aic-grid"></div>
+  <div class="aic-grid"><!-- cms-fallback:workspace -->
+<div class="aic-card">
+            <div class="aic-title">Day Pass</div>
+            <p class="aic-desc">Drop in for a day — a flexible seat in the coworking area with high-speed Wi-Fi, power and access to the community.</p>
+          </div>
+        
+          <div class="aic-card">
+            <div class="aic-title">Flexi Seat</div>
+            <p class="aic-desc">Hot-desk anywhere in the workspace on a monthly plan — sit where you like, whenever you need to work.</p>
+          </div>
+        
+          <div class="aic-card">
+            <div class="aic-title">Dedicated Seat</div>
+            <p class="aic-desc">Your own reserved desk in the shared workspace, ready and waiting for you every working day.</p>
+          </div>
+        
+          <div class="aic-card">
+            <div class="aic-title">Virtual Office</div>
+            <p class="aic-desc">A professional business address at Offbeat CCU — mail handling and presence without a physical desk.</p>
+          </div>
+        
+          <div class="aic-card">
+            <div class="aic-title">Meeting Rooms</div>
+            <p class="aic-desc">Bookable rooms for meetings, client pitches, workshops and demo days — by the hour or the day.</p>
+          </div>
+        
+          <div class="aic-card">
+            <div class="aic-title">Lab Membership</div>
+            <p class="aic-desc">Access to the AI / Product Lab and Media & Design Studio for building, prototyping and creating.</p>
+          </div>
+<!-- /cms-fallback:workspace --></div>
 
   <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:40px">
     <a href="/booking" class="hero-btn primary" style="padding:14px 30px">Book a Workspace →</a>
-    <p style="font-size:13px;color:rgba(255,255,255,.4)">Need a desk sooner? Write to <a href="mailto:contact@aic-techno.com" style="color:rgba(255,255,255,.8);font-weight:600">contact@aic-techno.com</a> and we'll sort it out manually.</p>
+    <p style="font-size:13px;color:rgba(255,255,255,.4)">Questions about a plan? Write to <a href="mailto:contact@aic-techno.com" style="color:rgba(255,255,255,.8);font-weight:600">contact@aic-techno.com</a> and we'll sort it out manually.</p>
   </div>
 </section>
 
@@ -1158,7 +2326,187 @@ nav{top:32px}
     <p class="sec-p dark-text rev">We are building a world-class incubation team. If you are passionate about startups, innovation and making Eastern India's entrepreneurship ecosystem stronger — we want to hear from you.</p>
   </div>
 
-  <div class="careers-grid"></div>
+  <div class="careers-grid"><!-- cms-fallback:careers -->
+<div class="job-card">
+              <div class="job-left">
+                <div>
+                  <div class="job-dept">Leadership</div>
+                  <div class="job-title">Chief Executive Officer (CEO)</div>
+                  <div class="job-meta">
+                    <span class="job-tag">Full-Time</span><span class="job-tag">Kolkata</span><span class="job-tag">Leadership</span>
+                  </div>
+                </div>
+              </div>
+              <a class="job-apply" href="https://forms.gle/bWcwfJvqXJzzwfJ29" target="_blank" rel="noopener">
+                Apply Now →
+              </a>
+            </div>
+          
+            <div class="job-card">
+              <div class="job-left">
+                <div>
+                  <div class="job-dept">Leadership</div>
+                  <div class="job-title">COO / Head of Incubation</div>
+                  <div class="job-meta">
+                    <span class="job-tag">Full-Time</span><span class="job-tag">Kolkata</span><span class="job-tag">Operations</span>
+                  </div>
+                </div>
+              </div>
+              <a class="job-apply" href="https://forms.gle/bWcwfJvqXJzzwfJ29" target="_blank" rel="noopener">
+                Apply Now →
+              </a>
+            </div>
+          
+            <div class="job-card">
+              <div class="job-left">
+                <div>
+                  <div class="job-dept">Finance & Compliance</div>
+                  <div class="job-title">Finance & Compliance Lead</div>
+                  <div class="job-meta">
+                    <span class="job-tag">Full-Time</span><span class="job-tag">Kolkata</span><span class="job-tag">Finance</span>
+                  </div>
+                </div>
+              </div>
+              <a class="job-apply" href="https://forms.gle/bWcwfJvqXJzzwfJ29" target="_blank" rel="noopener">
+                Apply Now →
+              </a>
+            </div>
+          
+            <div class="job-card">
+              <div class="job-left">
+                <div>
+                  <div class="job-dept">Programme Management</div>
+                  <div class="job-title">Domain Incubation Managers</div>
+                  <div class="job-meta">
+                    <span class="job-tag">Full-Time</span><span class="job-tag">Kolkata</span><span class="job-tag">Incubation</span>
+                  </div>
+                </div>
+              </div>
+              <a class="job-apply" href="https://forms.gle/bWcwfJvqXJzzwfJ29" target="_blank" rel="noopener">
+                Apply Now →
+              </a>
+            </div>
+          
+            <div class="job-card">
+              <div class="job-left">
+                <div>
+                  <div class="job-dept">Programme Management</div>
+                  <div class="job-title">Programs / Cohort Manager</div>
+                  <div class="job-meta">
+                    <span class="job-tag">Full-Time</span><span class="job-tag">Kolkata</span><span class="job-tag">Programmes</span>
+                  </div>
+                </div>
+              </div>
+              <a class="job-apply" href="https://forms.gle/bWcwfJvqXJzzwfJ29" target="_blank" rel="noopener">
+                Apply Now →
+              </a>
+            </div>
+          
+            <div class="job-card">
+              <div class="job-left">
+                <div>
+                  <div class="job-dept">Business Development</div>
+                  <div class="job-title">Partnerships & Mentor Lead</div>
+                  <div class="job-meta">
+                    <span class="job-tag">Full-Time</span><span class="job-tag">Kolkata</span><span class="job-tag">Partnerships</span>
+                  </div>
+                </div>
+              </div>
+              <a class="job-apply" href="https://forms.gle/bWcwfJvqXJzzwfJ29" target="_blank" rel="noopener">
+                Apply Now →
+              </a>
+            </div>
+          
+            <div class="job-card">
+              <div class="job-left">
+                <div>
+                  <div class="job-dept">Investment</div>
+                  <div class="job-title">Seed / Investment Manager</div>
+                  <div class="job-meta">
+                    <span class="job-tag">Full-Time</span><span class="job-tag">Kolkata</span><span class="job-tag">Funding</span>
+                  </div>
+                </div>
+              </div>
+              <a class="job-apply" href="https://forms.gle/bWcwfJvqXJzzwfJ29" target="_blank" rel="noopener">
+                Apply Now →
+              </a>
+            </div>
+          
+            <div class="job-card">
+              <div class="job-left">
+                <div>
+                  <div class="job-dept">Operations</div>
+                  <div class="job-title">Lab / Makerspace Managers</div>
+                  <div class="job-meta">
+                    <span class="job-tag">Full-Time</span><span class="job-tag">Kolkata</span><span class="job-tag">Makerspace</span>
+                  </div>
+                </div>
+              </div>
+              <a class="job-apply" href="https://forms.gle/bWcwfJvqXJzzwfJ29" target="_blank" rel="noopener">
+                Apply Now →
+              </a>
+            </div>
+          
+            <div class="job-card">
+              <div class="job-left">
+                <div>
+                  <div class="job-dept">Data & Systems</div>
+                  <div class="job-title">MIS / Data Specialist</div>
+                  <div class="job-meta">
+                    <span class="job-tag">Full-Time</span><span class="job-tag">Kolkata</span><span class="job-tag">Data</span>
+                  </div>
+                </div>
+              </div>
+              <a class="job-apply" href="https://forms.gle/bWcwfJvqXJzzwfJ29" target="_blank" rel="noopener">
+                Apply Now →
+              </a>
+            </div>
+          
+            <div class="job-card">
+              <div class="job-left">
+                <div>
+                  <div class="job-dept">Marketing</div>
+                  <div class="job-title">Marketing & Outreach</div>
+                  <div class="job-meta">
+                    <span class="job-tag">Full-Time</span><span class="job-tag">Kolkata</span><span class="job-tag">Outreach</span>
+                  </div>
+                </div>
+              </div>
+              <a class="job-apply" href="https://forms.gle/bWcwfJvqXJzzwfJ29" target="_blank" rel="noopener">
+                Apply Now →
+              </a>
+            </div>
+          
+            <div class="job-card">
+              <div class="job-left">
+                <div>
+                  <div class="job-dept">Legal</div>
+                  <div class="job-title">Legal / IP Officer</div>
+                  <div class="job-meta">
+                    <span class="job-tag">Full-Time</span><span class="job-tag">Kolkata</span><span class="job-tag">Legal / IP</span>
+                  </div>
+                </div>
+              </div>
+              <a class="job-apply" href="https://forms.gle/bWcwfJvqXJzzwfJ29" target="_blank" rel="noopener">
+                Apply Now →
+              </a>
+            </div>
+          
+            <div class="job-card">
+              <div class="job-left">
+                <div>
+                  <div class="job-dept">Operations</div>
+                  <div class="job-title">Admin & Coordination</div>
+                  <div class="job-meta">
+                    <span class="job-tag">Full-Time</span><span class="job-tag">Kolkata</span><span class="job-tag">Administration</span>
+                  </div>
+                </div>
+              </div>
+              <a class="job-apply" href="https://forms.gle/bWcwfJvqXJzzwfJ29" target="_blank" rel="noopener">
+                Apply Now →
+              </a>
+            </div>
+<!-- /cms-fallback:careers --></div>
   <p style="margin-top:24px;font-size:13px;color:var(--gray4);text-align:center">
     More roles to be posted. Send your expression of interest to <a href="mailto:contact@aic-techno.com" style="color:var(--black);font-weight:600;text-decoration:underline">contact@aic-techno.com</a>
   </p>
@@ -1171,10 +2519,58 @@ nav{top:32px}
   <p class="partners-sub rev">Organisations, institutions and ecosystem supporters that make AIC Techno Innovation and Incubation Council possible.</p>
 
   <div class="partners-section-label rev">Government &amp; Programme Support</div>
-  <div class="partners-row"></div>
+  <div class="partners-row"><!-- cms-fallback:partners0 -->
+<div class="partner-logo featured">
+        NITI Aayog
+      </div>
+    
+      <div class="partner-logo featured">
+        Atal Innovation Mission
+      </div>
+    
+      <div class="partner-logo ">
+        DPIIT Startup India
+      </div>
+    
+      <div class="partner-logo ">
+        MeitY Startup Hub
+      </div>
+    
+      <div class="partner-logo ">
+        MSME India
+      </div>
+    
+      <div class="partner-logo ">
+        Govt. of West Bengal
+      </div>
+    
+      <div class="partner-logo ">
+        New Partner
+      </div>
+    
+      <div class="partner-logo ">
+        New Partner
+      </div>
+<!-- /cms-fallback:partners0 --></div>
 
   <div class="partners-section-label rev">Institutional Partners</div>
-  <div class="partners-row"></div>
+  <div class="partners-row"><!-- cms-fallback:partners1 -->
+<div class="partner-logo featured">
+        Techno India University
+      </div>
+    
+      <div class="partner-logo featured">
+        Techno India Group
+      </div>
+    
+      <div class="partner-logo ">
+        Offbeat CCU
+      </div>
+    
+      <div class="partner-logo ">
+        Startup Bengal
+      </div>
+<!-- /cms-fallback:partners1 --></div>
 
   <div class="partners-section-label rev">Fab Lab Partner</div>
   <div class="fablab-feature rev" id="fablabFeature">
@@ -1244,7 +2640,7 @@ nav{top:32px}
   </div>
 
   <div class="partners-section-label rev">Technology &amp; Cloud Partners</div>
-  <div class="partners-row"></div>
+  <div class="partners-row"><!-- cms-fallback:partners2 --><!-- /cms-fallback:partners2 --></div>
 
   <p style="font-size:13px;color:rgba(255,255,255,.3);margin-top:8px">
     Interested in partnering? Write to <a href="mailto:contact@aic-techno.com" style="color:#fff;font-weight:600">contact@aic-techno.com</a>
@@ -1257,7 +2653,57 @@ nav{top:32px}
   <h2 class="sec-h dark-text rev">Gallery</h2>
   <p class="sec-p dark-text rev">Snapshots from our events, workshops and the AIC Techno community in action.</p>
 
-  <div class="gallery-grid"></div>
+  <div class="gallery-grid"><!-- cms-fallback:gallery -->
+<div class="gallery-shot rev" data-full="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790252064608-263A6061.jpg?alt=media&token=871cefc4-c0bc-45f7-bdf6-122ef0e12f88" data-caption="Building West Bengal’s Startup Ecosystem AIC Techno begins its journey as the state’s first Atal Incubation Centre.">
+        <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790252064608-263A6061.jpg?alt=media&token=871cefc4-c0bc-45f7-bdf6-122ef0e12f88" alt="Building West Bengal’s Startup Ecosystem AIC Techno begins its journey as the state’s first Atal Incubation Centre." loading="lazy" onerror="this.parentElement.remove()">
+        <div class="gallery-caption">Building West Bengal’s Startup Ecosystem AIC Techno begins its journey as the state’s first Atal Incubation Centre.</div>
+      </div>
+    
+      <div class="gallery-shot rev" data-full="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790252155626-263A6670.jpg?alt=media&token=101ad88c-b873-4851-95e3-af6c787b3c7c" data-caption="AIC Techno Inauguration | 26 July 2026 A landmark launch graced by Dr. Ashok Kumar Lahiri, Shri Swapan Dasgupta, Prof. Suman Chakraborty and Mr. Meghdut RoyChowdhury.">
+        <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790252155626-263A6670.jpg?alt=media&token=101ad88c-b873-4851-95e3-af6c787b3c7c" alt="AIC Techno Inauguration | 26 July 2026 A landmark launch graced by Dr. Ashok Kumar Lahiri, Shri Swapan Dasgupta, Prof. Suman Chakraborty and Mr. Meghdut RoyChowdhury." loading="lazy" onerror="this.parentElement.remove()">
+        <div class="gallery-caption">AIC Techno Inauguration | 26 July 2026 A landmark launch graced by Dr. Ashok Kumar Lahiri, Shri Swapan Dasgupta, Prof. Suman Chakraborty and Mr. Meghdut RoyChowdhury.</div>
+      </div>
+    
+      <div class="gallery-shot rev" data-full="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790252663428-263A7297.jpg?alt=media&token=ace29ac4-3586-4c51-9772-7189dfd8e0ae" data-caption="Team AIC Techno | A collective commitment towards advancing innovation, incubation and entrepreneurship in West Bengal.">
+        <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790252663428-263A7297.jpg?alt=media&token=ace29ac4-3586-4c51-9772-7189dfd8e0ae" alt="Team AIC Techno | A collective commitment towards advancing innovation, incubation and entrepreneurship in West Bengal." loading="lazy" onerror="this.parentElement.remove()">
+        <div class="gallery-caption">Team AIC Techno | A collective commitment towards advancing innovation, incubation and entrepreneurship in West Bengal.</div>
+      </div>
+    
+      <div class="gallery-shot rev" data-full="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1785840039420-263A5692.jpg?alt=media&token=50233520-8dfb-401f-8a64-0df896f3114e" data-caption="	Inside the incubation centre">
+        <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1785840039420-263A5692.jpg?alt=media&token=50233520-8dfb-401f-8a64-0df896f3114e" alt="	Inside the incubation centre" loading="lazy" onerror="this.parentElement.remove()">
+        <div class="gallery-caption">	Inside the incubation centre</div>
+      </div>
+    
+      <div class="gallery-shot rev" data-full="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1785840062841-263A5627.jpg?alt=media&token=3ab93be7-dbd8-4622-8155-9f31a0268457" data-caption="Reception at the Bengal Innovation Hub">
+        <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1785840062841-263A5627.jpg?alt=media&token=3ab93be7-dbd8-4622-8155-9f31a0268457" alt="Reception at the Bengal Innovation Hub" loading="lazy" onerror="this.parentElement.remove()">
+        <div class="gallery-caption">Reception at the Bengal Innovation Hub</div>
+      </div>
+    
+      <div class="gallery-shot rev" data-full="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790254637585-TIU_3646-Enhanced-NR.jpg?alt=media&token=cc013f72-a588-4144-8209-1752a42b79ca" data-caption="Media & Entertainment Startup Mixer | 30 July 2026 Bringing together 50 growth-stage founders for meaningful dialogue, collaboration and ecosystem-building with AIC Techno leadership.">
+        <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790254637585-TIU_3646-Enhanced-NR.jpg?alt=media&token=cc013f72-a588-4144-8209-1752a42b79ca" alt="Media & Entertainment Startup Mixer | 30 July 2026 Bringing together 50 growth-stage founders for meaningful dialogue, collaboration and ecosystem-building with AIC Techno leadership." loading="lazy" onerror="this.parentElement.remove()">
+        <div class="gallery-caption">Media & Entertainment Startup Mixer | 30 July 2026 Bringing together 50 growth-stage founders for meaningful dialogue, collaboration and ecosystem-building with AIC Techno leadership.</div>
+      </div>
+    
+      <div class="gallery-shot rev" data-full="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790254724871-TIU_3583-Enhanced-NR.jpg?alt=media&token=3627814c-d274-43f2-ae99-5d3c347f19f1" data-caption="Key Speakers Dibya Chatterjee, Vertical Head – Media & Entertainment, and Dr. Rohini Sharma, COO, engaging with founders on opportunities, challenges and sustainable venture building.">
+        <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790254724871-TIU_3583-Enhanced-NR.jpg?alt=media&token=3627814c-d274-43f2-ae99-5d3c347f19f1" alt="Key Speakers Dibya Chatterjee, Vertical Head – Media & Entertainment, and Dr. Rohini Sharma, COO, engaging with founders on opportunities, challenges and sustainable venture building." loading="lazy" onerror="this.parentElement.remove()">
+        <div class="gallery-caption">Key Speakers Dibya Chatterjee, Vertical Head – Media & Entertainment, and Dr. Rohini Sharma, COO, engaging with founders on opportunities, challenges and sustainable venture building.</div>
+      </div>
+    
+      <div class="gallery-shot rev" data-full="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790255159353-TIU_1858.jpg?alt=media&token=3d167cc3-05c3-4ac1-8737-0e269973b56e" data-caption="AIC Techno Inaugural Cohort Orientation | 17 August 2026 Welcoming 60 startups with distinguished leaders, mentors and ecosystem partners for the beginning of their incubation and acceleration journey.">
+        <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790255159353-TIU_1858.jpg?alt=media&token=3d167cc3-05c3-4ac1-8737-0e269973b56e" alt="AIC Techno Inaugural Cohort Orientation | 17 August 2026 Welcoming 60 startups with distinguished leaders, mentors and ecosystem partners for the beginning of their incubation and acceleration journey." loading="lazy" onerror="this.parentElement.remove()">
+        <div class="gallery-caption">AIC Techno Inaugural Cohort Orientation | 17 August 2026 Welcoming 60 startups with distinguished leaders, mentors and ecosystem partners for the beginning of their incubation and acceleration journey.</div>
+      </div>
+    
+      <div class="gallery-shot rev" data-full="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790150395752-0W9A4038.jpg?alt=media&token=bb523317-7619-4d1a-9b86-f915bb1c4a6d" data-caption="AIC Techno's  stall st Bengal Business Council’s Annual Convention & Vision Conclave 4.0">
+        <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1790150395752-0W9A4038.jpg?alt=media&token=bb523317-7619-4d1a-9b86-f915bb1c4a6d" alt="AIC Techno's  stall st Bengal Business Council’s Annual Convention & Vision Conclave 4.0" loading="lazy" onerror="this.parentElement.remove()">
+        <div class="gallery-caption">AIC Techno's  stall st Bengal Business Council’s Annual Convention & Vision Conclave 4.0</div>
+      </div>
+    
+      <div class="gallery-shot rev" data-full="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1785840105784-263A5632.jpg?alt=media&token=8d21a348-fdfe-42ce-bd7b-b72d4d78d35a" data-caption="Bengal Innovation Hub — AIC Techno entrance">
+        <img src="https://firebasestorage.googleapis.com/v0/b/aic-techno-cms.firebasestorage.app/o/gallery%2F1785840105784-263A5632.jpg?alt=media&token=8d21a348-fdfe-42ce-bd7b-b72d4d78d35a" alt="Bengal Innovation Hub — AIC Techno entrance" loading="lazy" onerror="this.parentElement.remove()">
+        <div class="gallery-caption">Bengal Innovation Hub — AIC Techno entrance</div>
+      </div>
+<!-- /cms-fallback:gallery --></div>
 </section>
 
 <!-- ── NEWS & MEDIA ──────────────────────────────────────────── -->
@@ -1266,9 +2712,89 @@ nav{top:32px}
   <h2 class="sec-h dark-text rev">News &amp; Media</h2>
   <p class="sec-p dark-text rev">Coverage and highlights featuring AIC Techno Innovation and Incubation Council.</p>
 
-  <div class="news-grid"></div>
+  <div class="news-grid"><!-- cms-fallback:news -->
+<div class="news-card rev">
+        
+        <div class="news-body">
+          <div class="news-meta">
+            <span class="news-source">India Blooms</span>
+            <span>28 July, 2026</span>
+          </div>
+          <div class="news-title">Techno India launches eastern India's first Atal Incubation Centre</div>
+          <p class="news-excerpt">Stressing the need to encourage the culture of entrepreneurship and risk-taking in West Bengal, state Finance Minister Swapan Dasgupta said that the government will formulate a dedicated startup policy after tabling its new industrial policy by August 15.</p>
+          <a class="news-link" href="https://www.indiablooms.com/finance/as-innovation-takes-centre-stage-techno-india-launches-eastern-indias-first-atal-incubation-centre/details" target="_blank" rel="noopener">Read Article →</a>
+        </div>
+      </div>
+    
+      <div class="news-card rev">
+        
+        <div class="news-body">
+          <div class="news-meta">
+            <span class="news-source">The Statesman</span>
+            <span>26 July, 2026</span>
+          </div>
+          <div class="news-title">Bengal to formulate startup policy after tabling industrial policy by August 15: Swapan Dasgupta</div>
+          <p class="news-excerpt">“People do not want to take risks in Bengal because  government jobs are lucrative,” West Bengal Finance Minister Swapan Dasgupta said.</p>
+          <a class="news-link" href="https://www.thestatesman.com/cities/kolkata/bengal-to-formulate-startup-policy-after-tabling-industrial-policy-by-august-15-swapan-dasgupta-1503621060.html" target="_blank" rel="noopener">Read Article →</a>
+        </div>
+      </div>
+    
+      <div class="news-card rev">
+        
+        <div class="news-body">
+          <div class="news-meta">
+            <span class="news-source">The Kolkata Mail</span>
+            <span>29 Sept @026</span>
+          </div>
+          <div class="news-title">Darshanarthi Live Viewers' Choice Awards 2026 Launched</div>
+          <p class="news-excerpt">Darshanarthi Live, a startup incubated by AIC Techno, launched the Darshanarthi Live Viewers’ Choice Awards 2026 at AIC Techno in Topsia, Kolkata, adding a new dimension of audience engagement to the Durga Puja experience.</p>
+          <a class="news-link" href="https://share.google/WKEuJJBYliGGqmDUv" target="_blank" rel="noopener">Read Article →</a>
+        </div>
+      </div>
+<!-- /cms-fallback:news --></div>
   <div class="news-cta rev">
     <a href="news.html" class="hero-btn primary">View All News →</a>
+  </div>
+</section>
+
+<!-- ── FAQ (mirrored in the FAQPage JSON-LD in <head>) ───────────── -->
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="sec-tag dark rev">FAQ</div>
+  <h2 class="sec-h dark-text rev" id="faqTitle">Frequently Asked Questions</h2>
+  <p class="sec-p dark-text rev">Quick answers about AIC Techno Innovation and Incubation Council, applying as a startup and working from our space in Kolkata.</p>
+  <div class="faq-list">
+    <details class="faq-item" open>
+      <summary>What is AIC Techno Innovation and Incubation Council?</summary>
+      <p>AIC Techno Innovation and Incubation Council (AIC Techno) is West Bengal's first Atal Incubation Centre. It is a Techno India University initiative, supported by Atal Innovation Mission, NITI Aayog, Government of India, that helps startups go from idea to MVP to market from its centre at Offbeat CCU, Kolkata.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Is AIC Techno recognised by the Government of India?</summary>
+      <p>Yes. AIC Techno is formally supported by Atal Innovation Mission (AIM), NITI Aayog, Government of India, with grant-in-aid of up to ₹10 crore over five years to build incubation infrastructure. As an AIM-recognised Atal Incubation Centre it follows AIM guidelines on transparent selection, governance and public reporting.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Which sectors does AIC Techno incubate?</summary>
+      <p>AIC Techno incubates startups in three focus sectors: Social Innovation and Social Business; Emerging Technology, including AI, CS-IT, cybersecurity and EdTech; and Media, Entertainment and Design.</p>
+    </details>
+    <details class="faq-item">
+      <summary>How can my startup apply to AIC Techno?</summary>
+      <p>Choose the track that matches your stage and apply through its form in the <a href="#apply">Apply section</a>: Pre-Incubation for an idea or first prototype, Incubation for startups with a working prototype, or Scale-Up for startups ready to raise funds, expand or enter new markets.</p>
+    </details>
+    <details class="faq-item">
+      <summary>What support do incubated startups get?</summary>
+      <p>Incubated startups get structured support from idea to MVP to market: workspace, an AI/Product Lab, a Media and Design Studio, expert mentorship from AIC Techno's ecosystem enablers, business clinics, investor connects and milestone-driven programmes.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Where is AIC Techno located?</summary>
+      <p>AIC Techno is at Offbeat CCU, Topsia, Kolkata 700039, West Bengal — a creative and professional workspace that is well connected by metro, road and public transport. <a href="https://maps.google.com/?q=Offbeat+CCU+TopCat+CCU+Topsia+Kolkata" target="_blank" rel="noopener">Open in Google Maps</a>.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Can I book coworking space at AIC Techno if I am not incubated?</summary>
+      <p>Yes. External founders and freelancers can book a day pass for ₹500 per day or a dedicated desk for ₹6,500 per month, and anyone can book meeting rooms from ₹150 per hour. Incubated startups get lower rates. <a href="/booking">Book a workspace online</a>.</p>
+    </details>
+    <details class="faq-item">
+      <summary>How do I contact AIC Techno?</summary>
+      <p>Email <a href="mailto:contact@aic-techno.com">contact@aic-techno.com</a>, call <a href="tel:+917890010537">+91-78900 10537</a>, or <a href="/contact">send us a message</a> about your startup idea.</p>
+    </details>
   </div>
 </section>
 
@@ -1286,7 +2812,7 @@ nav{top:32px}
   <div class="footer-grid">
     <div class="footer-brand">
       <div class="footer-brand-name">
-        <img src="assets/aic-main-logo.png" alt="AIC Techno Innovation and Incubation Council — Atal Incubation Centre" style="height:64px;width:auto;object-fit:contain;background:#fff;border-radius:6px;padding:6px">
+        <img src="assets/aic-main-logo-web.png" alt="AIC Techno Innovation and Incubation Council — Atal Incubation Centre" style="height:64px;width:auto;object-fit:contain;background:#fff;border-radius:6px;padding:6px">
       </div>
       <p>Center for Innovation &amp; Entrepreneurship. A Techno India University Initiative. Supported by Atal Innovation Mission, NITI Aayog, Government of India.</p>
       <div class="footer-aim-line">Supported by <strong>&nbsp;Atal Innovation Mission, NITI Aayog&nbsp;</strong></div>
@@ -1298,7 +2824,7 @@ nav{top:32px}
       <a href="#aic">About AIC</a>
       <a href="#location">Location</a>
       <a href="#mentors">Ecosystem Enablers</a>
-      <a href="https://aic-techno.com/back2bengal">Back2Bengal</a>
+      <a href="/back2bengal">Back2Bengal</a>
       <a href="#careers">Careers</a>
       <a href="#partners">Partners</a>
       <a href="#gallery">Gallery</a>
@@ -1421,13 +2947,17 @@ document.addEventListener('click',e=>{
   }
 });
 
-/* Pujo installation popup — shown once per browser session */
+/* Site announcement popup — shown once per browser session, until data-ends (if set) */
 (function(){
-  const modal=document.getElementById('pujoPop');
+  const modal=document.getElementById('sitePop');
   if(!modal)return;
-  const closeBtn=document.getElementById('pujoPopClose');
-  const cta=document.getElementById('pujoPopCta');
-  const KEY='aicPujoPopSeen';
+  const ends=modal.dataset.ends;
+  if(ends){
+    const last=new Date(ends+'T23:59:59');
+    if(!isNaN(last)&&Date.now()>last.getTime())return;
+  }
+  const closeBtn=document.getElementById('sitePopClose');
+  const KEY='aicSitePopSeen:'+(modal.dataset.version||'1');
   let seen=false;
   try{seen=sessionStorage.getItem(KEY)==='1'}catch(e){}
   if(seen)return;
@@ -1446,7 +2976,7 @@ document.addEventListener('click',e=>{
     if(lastFocus&&lastFocus.focus)lastFocus.focus();
   }
   closeBtn.addEventListener('click',close);
-  cta.addEventListener('click',close);
+  modal.querySelectorAll('[data-pop-close]').forEach(a=>a.addEventListener('click',close));
   modal.addEventListener('click',e=>{if(e.target===modal)close()});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))close()});
   window.addEventListener('load',()=>setTimeout(open,1500));

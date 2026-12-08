@@ -1,9 +1,18 @@
 {
   "rewrites": [
-    { "source": "/booking", "destination": "/workspace-booking.html" },
-    { "source": "/dashboard", "destination": "/booking-dashboard.html" },
-    { "source": "/contact", "destination": "/contact.html" },
-    { "source": "/startup-login", "destination": "/startup-login.html" },
-    { "source": "/startup", "destination": "/startup-dashboard.html" }
+    {"source": "/booking", "destination": "/workspace-booking.html"},
+    {"source": "/dashboard", "destination": "/booking-dashboard.html"},
+    {"source": "/contact", "destination": "/contact.html"},
+    {"source": "/startup-login", "destination": "/startup-login.html"},
+    {"source": "/startup", "destination": "/startup-dashboard.html"},
+    {"source": "/back2bengal", "destination": "/back2bengal.html"}
+  ],
+  "redirects": [
+    {"source": "/:path*", "has": [{"type": "host", "value": "aic-techno.com"}], "destination": "https://www.aic-techno.com/:path*", "permanent": true},
+    {"source": "/workspace-booking-soon.html", "destination": "/booking", "permanent": true},
+    {"source": "/workspace-booking-soon", "destination": "/booking", "permanent": true}
+  ],
+  "headers": [
+    {"source": "/llms.txt", "headers": [{"key": "Content-Type", "value": "text/plain; charset=utf-8"}]}
   ]
 }
