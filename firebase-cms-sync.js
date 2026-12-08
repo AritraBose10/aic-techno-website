@@ -608,10 +608,17 @@
     const page404El = document.getElementById("page-404");
     const pageContainerEl = document.getElementById("page-body-container");
 
+    function setHeadTag(selector, create, attrs) {
+      let el = document.head.querySelector(selector);
+      if (!el) { el = document.createElement(create); document.head.appendChild(el); }
+      Object.keys(attrs).forEach((k) => el.setAttribute(k, attrs[k]));
+    }
+
     function show404() {
       if (pageContainerEl) pageContainerEl.style.display = "none";
       if (page404El) page404El.style.display = "block";
       document.title = "404 - Page Not Found | AIC Techno";
+      setHeadTag('meta[name="robots"]', "meta", { name: "robots", content: "noindex" });
     }
 
     if (!slug) {
@@ -665,6 +672,16 @@
 
           if (page404El) page404El.style.display = "none";
           if (pageContainerEl) pageContainerEl.style.display = "block";
+
+          // Canonical URL + social preview for the published page.
+          const canonical = "https://www.aic-techno.com/page.html?slug=" + encodeURIComponent(slug);
+          setHeadTag('link[rel="canonical"]', "link", { rel: "canonical", href: canonical });
+          setHeadTag('meta[name="robots"]', "meta", { name: "robots", content: "index, follow, max-image-preview:large" });
+          setHeadTag('meta[property="og:url"]', "meta", { property: "og:url", content: canonical });
+          setHeadTag('meta[property="og:title"]', "meta", { property: "og:title", content: document.title });
+          if (pageData.metaDescription) {
+            setHeadTag('meta[property="og:description"]', "meta", { property: "og:description", content: pageData.metaDescription });
+          }
         },
         (err) => {
           console.error("Page sync error:", err);

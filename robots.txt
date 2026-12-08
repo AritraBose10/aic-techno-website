@@ -1,0 +1,9 @@
+# AIC Techno Innovation and Incubation Council — https://www.aic-techno.com
+# All crawlers, including AI search assistants (GPTBot, OAI-SearchBot, ChatGPT-User,
+# PerplexityBot, ClaudeBot, Claude-SearchBot, Google-Extended, Bingbot), are welcome.
+# Private dashboards carry a noindex tag instead of being listed here.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.aic-techno.com/sitemap.xml
