@@ -1,9 +1,14 @@
 {
   "rewrites": [
-    { "source": "/booking", "destination": "/workspace-booking.html" },
-    { "source": "/dashboard", "destination": "/booking-dashboard.html" },
-    { "source": "/contact", "destination": "/contact.html" },
-    { "source": "/startup-login", "destination": "/startup-login.html" },
-    { "source": "/startup", "destination": "/startup-dashboard.html" }
+    {"source": "/booking", "destination": "/workspace-booking.html"},
+    {"source": "/dashboard", "destination": "/booking-dashboard.html"},
+    {"source": "/contact", "destination": "/contact.html"},
+    {"source": "/startup-login", "destination": "/startup-login.html"},
+    {"source": "/startup", "destination": "/startup-dashboard.html"},
+    {"source": "/back2bengal", "destination": "/back2bengal.html"}
+  ],
+  "redirects": [
+    {"source": "/workspace-booking-soon.html", "destination": "/booking", "permanent": true},
+    {"source": "/workspace-booking-soon", "destination": "/booking", "permanent": true}
   ]
 }

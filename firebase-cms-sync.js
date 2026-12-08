@@ -85,14 +85,6 @@
         console.error("Navbar pages sync error:", err);
       });
 
-    // Track whether first mentor snapshot has resolved
-    let mentorsReady = false;
-    let extendedReady = false;
-
-    function checkReveal() {
-      if (mentorsReady && extendedReady) revealMentors();
-    }
-
     // ─── 1. MENTORS & BOARD MEMBERS (boardMembers collection) ─────────────────────
     db.collection("boardMembers").onSnapshot((snapshot) => {
       const allMentors = [];
@@ -126,12 +118,8 @@
         }
       }
 
-      mentorsReady = true;
-      checkReveal();
     }, (err) => {
       console.error("BoardMembers sync error:", err);
-      mentorsReady = true;
-      checkReveal();
     });
 
     // ─── 2. EXTENDED MENTORS (mentors collection) ────────────────────
@@ -159,12 +147,8 @@
         }
       }
 
-      extendedReady = true;
-      checkReveal();
     }, (err) => {
       console.error("Extended mentors sync error:", err);
-      extendedReady = true;
-      checkReveal();
     });
 
     // ─── 3. WORKSPACE PLANS (siteContent/workspace) ──────────────────────────
