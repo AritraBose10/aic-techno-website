@@ -155,3 +155,16 @@ match /contactSubmissions/{id} {
 Startups are matched by verified email, so a stray self-created Firebase account can't read
 anything, and the portal asks a startup to verify its email if Firebase hasn't marked it
 verified yet.
+
+## Static fallback for CMS sections (SEO / AI crawlers)
+
+Mentors, boards, careers, partners, gallery, news, workspace plans and apply tracks
+are rendered from Firestore by `firebase-cms-sync.js`. A snapshot of that content is
+baked into `index.html` and `news.html` (between `<!-- cms-fallback:… -->` markers) so
+crawlers that don't run JavaScript still see it. Visitors always get live data.
+
+After meaningful CMS edits, refresh the snapshot and commit the result:
+
+```bash
+node scripts/refresh-static-fallback.mjs
+```
